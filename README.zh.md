@@ -8,7 +8,7 @@
 - **侧栏工具条**（`dsh-plugin-sidebar-toolkit`）：可折叠的侧栏工具条，带原生多屏截图与一键重启 DSH；围绕「工具注册表」设计，后续可以持续添加小工具。
 - **套件**（`dsh-plugin-suite`）：一个元 bundle，用一条插件记录同时安装上面两个包。
 
-> **仓库：** [GLSYCOSMIC/dsh-plugin-suite](https://github.com/GLSYCOSMIC/dsh-plugin-suite) · 最新发布：`v1.0.0`
+> **仓库：** [GLSYCOSMIC/dsh-plugin-suite](https://github.com/GLSYCOSMIC/dsh-plugin-suite) · 最新发布：[`v1.0.0`](https://github.com/GLSYCOSMIC/dsh-plugin-suite/releases/tag/v1.0.0)
 
 ## 包含什么
 
@@ -207,11 +207,17 @@ docs/
 | [docs/DEVELOPMENT.md](docs/DEVELOPMENT.md) | 中文 | 架构、数据口径、RPC 契约、前端插槽、ADR |
 | [docs/CALIBRATION.md](docs/CALIBRATION.md) | 中文 | 对账校准设计 |
 | [docs/CHANGELOG.md](docs/CHANGELOG.md) | 英文 | 变更记录 |
+| [docs/RELEASE_NOTES_v1.0.0.md](docs/RELEASE_NOTES_v1.0.0.md) | 英文 / 中文 | 1.0.0 中英双文发布说明 |
 | [SECURITY.md](SECURITY.md) | 英文 | 数据流、凭据隔离、漏洞报告 |
+| [CONTRIBUTING.zh.md](CONTRIBUTING.zh.md) | 中文 | 贡献指南：issue、PR、本地测试、文档、发版边界 |
 | [docs/PUBLISHING.md](docs/PUBLISHING.md) | 中文 | 第一次发布到 GitHub 的清单 |
 | [packages/balance-usage/README.md](packages/balance-usage/README.md) | 英文 | 额度与消耗包说明 |
 | [packages/sidebar-toolkit/README.md](packages/sidebar-toolkit/README.md) | 英文 | 工具条包、内置工具与注册表 |
 | [packages/suite/README.md](packages/suite/README.md) | 英文 | 套件 bundle 及限制 |
+
+## 参与贡献
+
+欢迎提 issue 和 pull request。请先读 [CONTRIBUTING.zh.md](CONTRIBUTING.zh.md)（[English](CONTRIBUTING.md)）。安全漏洞请按 [SECURITY.md](SECURITY.md) 私下报告，不要公开提 issue。
 
 ## 许可
 

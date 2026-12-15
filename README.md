@@ -8,7 +8,7 @@ A monorepo of three [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-h
 - **Sidebar toolkit** (`dsh-plugin-sidebar-toolkit`) — a collapsible sidebar toolbar with native multi-monitor screenshots and one-click DSH restart, built around a tool registry so more small tools can be added later.
 - **Suite** (`dsh-plugin-suite`) — a meta bundle that installs both with a single plugin entry.
 
-> **Repository:** [GLSYCOSMIC/dsh-plugin-suite](https://github.com/GLSYCOSMIC/dsh-plugin-suite) · Latest release: `v1.0.0`
+> **Repository:** [GLSYCOSMIC/dsh-plugin-suite](https://github.com/GLSYCOSMIC/dsh-plugin-suite) · Latest release: [`v1.0.0`](https://github.com/GLSYCOSMIC/dsh-plugin-suite/releases/tag/v1.0.0)
 
 ## What's inside
 
@@ -208,11 +208,17 @@ docs/
 | [docs/DEVELOPMENT.md](docs/DEVELOPMENT.md) | Chinese | Architecture, data rules, RPC contracts, frontend slots, ADRs |
 | [docs/CALIBRATION.md](docs/CALIBRATION.md) | Chinese | Reconciliation calibration design |
 | [docs/CHANGELOG.md](docs/CHANGELOG.md) | English | Release history |
+| [docs/RELEASE_NOTES_v1.0.0.md](docs/RELEASE_NOTES_v1.0.0.md) | English / 中文 | Bilingual 1.0.0 release notes |
 | [SECURITY.md](SECURITY.md) | English | Data flow, credential isolation, vulnerability reporting |
+| [CONTRIBUTING.md](CONTRIBUTING.md) | English | Contribution guide: issues, PRs, tests, docs, release boundaries |
 | [docs/PUBLISHING.md](docs/PUBLISHING.md) | Chinese | First-time GitHub publishing checklist |
 | [packages/balance-usage/README.md](packages/balance-usage/README.md) | English | Balance package details |
 | [packages/sidebar-toolkit/README.md](packages/sidebar-toolkit/README.md) | English | Toolkit package, tools, registry |
 | [packages/suite/README.md](packages/suite/README.md) | English | Suite bundle and its limitations |
+
+## Contributing
+
+Issues and pull requests are welcome. Read [CONTRIBUTING.md](CONTRIBUTING.md) ([中文](CONTRIBUTING.zh.md)) first. For security reports, follow [SECURITY.md](SECURITY.md); do not use a public issue.
 
 ## License
 

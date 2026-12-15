@@ -39,6 +39,7 @@ dsh-plugin-balance-usage/          repository root (folder name kept)
 ├─ AGENTS.md                       this file
 ├─ README.md / README.zh.md        public overview (English / Chinese)
 ├─ SECURITY.md                     data flow, credential isolation, reporting
+├─ CONTRIBUTING.md / CONTRIBUTING.zh.md  contribution guide (English / Chinese)
 ├─ LICENSE                         MIT
 ├─ .gitignore
 ├─ packages/
@@ -192,7 +193,7 @@ Full version with checks and examples: `docs/MAINTAINING.md`.
 ## 10. Known gaps (2026-12-15)
 
 - The repository is public at `https://github.com/GLSYCOSMIC/dsh-plugin-suite`; `main` and `v1.0.0` are pushed. Suite dependencies are pinned to that repository and tag.
-- End-to-end installation of the suite from GitHub (`github:GLSYCOSMIC/dsh-plugin-suite#v1.0.0`) is still **unverified**. Locally, both standalone packages were installed from their directories into the desktop profile (`application: applied`) and their client slots and Host entries were inspected; a temporary local-dependency copy verified that the suite bundle inserts and loads both rows. A real user click-through of the dashboard, screenshot, and restart is still pending (see `docs/STATUS.md`).
+- End-to-end installation of the suite from GitHub (`github:GLSYCOSMIC/dsh-plugin-suite#v1.0.0`) is still **unverified**. Locally, both standalone packages were installed from their directories into the desktop profile (`application: applied`) and their client slots and Host entries were inspected; a temporary local-dependency copy verified that the suite bundle inserts and loads both rows. The user visually inspected the interface on 2026-12-15 and reported it correct; README screenshots and a complete click-through of the remaining features (dashboard details, screenshot copy/save, restart, calibration) are still pending (see `docs/STATUS.md`).
 - The desktop profile runs the two standalone packages (local directory installs); the old local-link package is disabled but still installed for rollback. Installing the suite from GitHub later requires disabling the standalone bundles first. Do not hand-edit the profile.
 - Native screenshot and restart are Windows-only; macOS/Linux support is not implemented.
 - Restart interrupts running tasks by design.
