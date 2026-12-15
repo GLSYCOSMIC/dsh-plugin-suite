@@ -1,0 +1,17 @@
+{
+  "name": "dsh-plugin-suite-repo",
+  "private": true,
+  "version": "1.0.0",
+  "description": "A DeepSeek Harness plugin suite: the Balance and usage dashboard plus a sidebar toolkit with native screenshots and one-click restart.",
+  "license": "MIT",
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "verify": "node tools/verify.mjs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/GLSYCOSMIC/dsh-plugin-suite.git"
+  }
+}

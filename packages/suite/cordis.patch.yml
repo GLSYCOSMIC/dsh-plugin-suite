@@ -1,0 +1,5 @@
+- insert:
+    - id: 'dsh-plugin-suite:sidebar-toolkit'
+      name: 'dsh-plugin-sidebar-toolkit'
+    - id: 'dsh-plugin-suite:balance-usage'
+      name: 'dsh-plugin-balance-usage'

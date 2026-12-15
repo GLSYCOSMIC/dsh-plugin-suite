@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Balance and usage suite",
+    "description": "One install for the Balance and usage dashboard (platform balances, local spend table, balance history and alerts, cache hit and savings, 14-day trend, per-turn subagent attribution, reconciliation calibration) and the Sidebar toolkit (native multi-monitor screenshots and one-click restart)."
+  }
+}

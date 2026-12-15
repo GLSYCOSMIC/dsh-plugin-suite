@@ -1,0 +1,43 @@
+{
+  "name": "dsh-plugin-suite",
+  "version": "1.0.0",
+  "description": "One-install collection: the Balance and usage dashboard plus the Sidebar toolkit (native screenshot and one-click restart).",
+  "type": "module",
+  "license": "MIT",
+  "icon": "./icon.svg",
+  "keywords": [
+    "dsh",
+    "deepseek-harness",
+    "plugin",
+    "suite"
+  ],
+  "exports": {
+    ".": "./index.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg"
+  ],
+  "engines": {
+    "dsh": "^0.3.0-rc.1"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "dependencies": {
+    "dsh-plugin-balance-usage": "github:GLSYCOSMIC/dsh-plugin-suite#v1.0.0&path:/packages/balance-usage",
+    "dsh-plugin-sidebar-toolkit": "github:GLSYCOSMIC/dsh-plugin-suite#v1.0.0&path:/packages/sidebar-toolkit"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/GLSYCOSMIC/dsh-plugin-suite.git",
+    "directory": "packages/suite"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Sidebar toolkit",
+    "description": "A collapsible toolbar at the bottom of the sidebar: native multi-monitor region screenshots (copy to the clipboard or save as PNG) and one-click DSH restart with a success confirmation. Its tool registry is built for adding more small tools."
+  }
+}

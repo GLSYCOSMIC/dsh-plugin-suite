@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Balance and usage",
+    "description": "Shows DeepSeek Platform balances read with the saved API key, plus local token spend from saved session logs. Hover the left-sidebar entry for today's hourly bars, total, and cache-hit rate, and open the page for today, this-week, and this-month totals with cache-hit rates, per-model and per-session breakdowns, a 14-day trend line, and an estimated CNY cost. Each completed reply also gains a small turn-usage line with its estimated cost and a details tooltip. A Calibrate control reconciles the estimate against the real Platform balance change and applies the resulting coefficient; its badge always says the calibrated numbers are still estimates. Spend counts every saved local session; the cost estimate uses DeepSeek's published API prices (weekday high hours cost twice the off-peak rate) and does not model Chinese public-holiday exceptions."
+  }
+}

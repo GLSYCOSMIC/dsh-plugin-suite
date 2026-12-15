@@ -1,0 +1,11 @@
+<svg width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect x="7" y="12" width="19" height="15" rx="4" stroke="url(#balance-usage)" stroke-width="2"/>
+  <path d="M11.6 23.2V20.6M16 23.2V17.4M20.4 23.2V14.4" stroke="url(#balance-usage)" stroke-width="2.2" stroke-linecap="round"/>
+  <circle cx="27" cy="9" r="3.4" fill="url(#balance-usage)"/>
+  <defs>
+    <linearGradient id="balance-usage" x1="7.5" y1="8" x2="27" y2="27" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#67C7FE"/>
+      <stop offset="1" stop-color="#3F77D8"/>
+    </linearGradient>
+  </defs>
+</svg>
